@@ -1,0 +1,10 @@
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\bin\Debug\netstandard2.1\MegastoreSimulatorMod.deps.json
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\bin\Debug\netstandard2.1\MegastoreSimulatorMod.dll
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\bin\Debug\netstandard2.1\MegastoreSimulatorMod.pdb
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.csproj.AssemblyReference.cache
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.AssemblyInfoInputs.cache
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.AssemblyInfo.cs
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.csproj.CoreCompileInputs.cache
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.dll
+C:\Users\Branden\.gemini\antigravity\scratch\MegastoreSimulatorMod\obj\Debug\netstandard2.1\MegastoreSimulatorMod.pdb
